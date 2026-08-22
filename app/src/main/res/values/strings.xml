@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VyperVic Island</string>
+    <string name="accessibility_service_label">VyperVic Island Engine</string>
+    <string name="accessibility_service_description">Powers the VyperVic Island overlay engine. Does not read or collect personal screen content.</string>
+    <string name="notification_listener_label">VyperVic Island Notifications</string>
+</resources>

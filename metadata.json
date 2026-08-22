@@ -1,0 +1,7 @@
+{
+  "name": "VyperVic Island",
+  "description": "Ultra-low battery Dynamic Island overlay with media controls, notification previews, quick replies, system alerts, and customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
